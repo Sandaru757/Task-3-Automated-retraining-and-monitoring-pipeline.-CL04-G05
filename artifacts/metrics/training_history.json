@@ -1,6 +1,6 @@
 {
     "model_type": "RandomForestRegressor",
-    "training_timestamp": "2026-12-02 09:47:03",
+    "training_timestamp": "2026-12-03 14:09:17",
     "training_samples": 41932,
     "number_of_features": 11,
     "hyperparameters": {
