@@ -54,7 +54,7 @@ stages:
     outs:
     - path: artifacts/metrics/training_history.json
       hash: md5
-      md5: 5603b70938e10d6cea90a17dd8141486
+      md5: 99fd1a9a3672632a47ba194e30f7d6f0
       size: 472
     - path: artifacts/models/model.pkl
       hash: md5
